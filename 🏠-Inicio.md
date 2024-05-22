@@ -1,0 +1,19 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mochos/mundito.github.io/main/_marca/Mundito-logo-300.png" alt="Logo" width="300" />
+</p>
+
+# Mundito 3
+
+Survival vanilla compatible con Java 1.20.1 y Bedrock
+
+**IP Java y Bedrock: **`mundito.mochos.xyz`
+
+**Puerto Bedrock: **`19132`
+
+## 📦 Mods recomendados (Java)
+
+**Instancia MultiMC:**
+Si usas el launcher MultiMC, puedes descargar la instancia lista para importar en [este enlace](https://github.com/mochos/mundito.github.io/raw/main/_cliente/Mundito.zip "Descargar instancia MultiMC").
+
+**Archivos para extraer en carpeta .minecraft:**
+Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en  [este enlace](https://github.com/mochos/mundito.github.io/raw/main/_cliente/.minecraft.zip "Descargar mods y configuración").
