@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/mochos/mundito.github.io/main/_marca/Mundito-logo-300.png" alt="Logo" width="300" />
 </p>
 
-# Mundito 3
-
 Survival vanilla compatible con Java 1.20.1 y Bedrock
 
 **IP Java y Bedrock: **`mundito.mochos.xyz`
