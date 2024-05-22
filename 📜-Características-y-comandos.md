@@ -10,6 +10,13 @@ Los jugadores no mueren inmediatamente. Caen al suelo y pueden ser revividos con
 ## Graves
 Los jugadores dejan una tumba privada al morir. Al reaparecer obtienen una brújula que los guía a su punto de muerte.
 
+## Waystones
+Al colocar una magnetita puedes vincularla a una Warp Key que puedes usar para regresar a este lugar.
+
+**Receta de la Warp Key:**
+
+![](https://i.imgur.com/N2t9pn1.png)
+
 ## Mochilas
 Cada jugador tiene una mochila con espacios de invantario adicionales. Este inventario se conserva al morir.
 
