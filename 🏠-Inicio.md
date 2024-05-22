@@ -15,3 +15,7 @@ Si usas el launcher MultiMC, puedes descargar la instancia lista para importar e
 
 **Archivos para extraer en carpeta .minecraft:**
 Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en  [este enlace](https://github.com/mochos/mundito.github.io/raw/main/_cliente/.minecraft.zip "Descargar mods y configuración").
+
+## ⚖️ Reglas del servidor
+
+## ℹ️ Enlaces
