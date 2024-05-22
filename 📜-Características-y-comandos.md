@@ -1,24 +1,22 @@
-## 📜 Características y comandos
-
-### Lootin
+## Lootin
 Los cofres de loot tienen inventario independiente para cada jugador. Basado en el mod Lootr
 
-### Treecapitator
+## Treecapitator
 Los árboles caen completamente al talarlos.
 
-### Revive
+## Revive
 Los jugadores no mueren inmediatamente. Caen al suelo y pueden ser revividos con una patata cocinada.
 
-### Graves
+## Graves
 Los jugadores dejan una tumba privada al morir. Al reaparecer obtienen una brújula que los guía a su punto de muerte.
 
-### Mochilas
+## Mochilas
 Cada jugador tiene una mochila con espacios de invantario adicionales. Este inventario se conserva al morir.
 
-### BottledExp
+## BottledExp
 Se puede convertir la experiencia en botellas de experiencia al golpear una mesa de encantamientos con un frasco de cristal.
 
-### LocketteX
+## LocketteX
 Se pueden privatizar cofres para proteger su contenido. Para privatizar un cofe se le debe poner un cartel con el texto [Protect]. 
 
 **Comandos:**
@@ -27,11 +25,11 @@ Se pueden privatizar cofres para proteger su contenido. Para privatizar un cofe 
 
 `/lockettex remove <nombre>` Quitar acceso a un jugador a tu cofre protegido. (Debes mirar el cartel del cofre mientras ejecutas el comando)
 
-### One Player Sleep
+## One Player Sleep
 Un solo jugador durmiendo es necesario para amanecer.
 
 
-### Simple Elevators
+## Simple Elevators
 Permite la creación de elevadores. Distancia máxima entre elevadores: 64 bloques
 
 **Dos tipos de elevadores**
@@ -39,10 +37,10 @@ Permite la creación de elevadores. Distancia máxima entre elevadores: 64 bloqu
 - Bloque de hierro sobre bloque de redstone
 - Alfombra de lana blanca sobre bloque de lana blanca
 
-### Shopkeepers
+## Shopkeepers
 Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del mundito.
 
-### Lands
+## Lands
 Protección de zonas. Los jugadores pueden reclamar chunks para privatizarlos.
 
 `/claim` Reclamar un chunk
@@ -51,7 +49,7 @@ Protección de zonas. Los jugadores pueden reclamar chunks para privatizarlos.
 
 `/lands delete` Eliminar área protegida
 
-### Mobs To Eggs
+## Mobs To Eggs
 Objetos para capturar criaturas. Clic derecho para lanzar o clic izquierdo para golpear. Este objeto se consigue en la tienda del mundito.
 
 **Criaturas permitidas**
