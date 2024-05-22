@@ -18,4 +18,7 @@ Si usas cualquier otro launcher, descarga los archivos para extraer en la carpet
 
 ## ⚖️ Reglas del servidor
 
-## ℹ️ Enlaces
+## ✅ Enlaces
+- [Discord de Team Mochos](https://discord.mochos.xyz/)
+- [Estado del servidor](https://mundito.mochos.xyz/)
+- [Mapa de los mundos](https://mundito.mochos.xyz/mapa)
