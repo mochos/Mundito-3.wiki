@@ -4,9 +4,9 @@
 
 Survival vanilla compatible con Java 1.20.1 y Bedrock
 
-**IP Java y Bedrock: **`mundito.mochos.xyz`
+**IP Java y Bedrock:** `mundito.mochos.xyz`
 
-**Puerto Bedrock: **`19132`
+**Puerto Bedrock:** `19132`
 
 ## 📦 Mods recomendados (Java)
 
