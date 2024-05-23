@@ -74,9 +74,9 @@ Protección de zonas. Puedes reclamar chunks para privatizarlos. Límite 5 land 
 
 `/land` Interfaz de opciones
 
-`/land map` Mapa de zonas
+`/land create <nombre>` Crea una zona protegida de 3x3 chunks
 
-`/land create <nombre>` Crea una zona protegida
+`/land map` Mapa de zonas
 
 `/land delete` Eliminar zona en la que estás parado
 
