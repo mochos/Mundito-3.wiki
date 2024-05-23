@@ -47,15 +47,33 @@ Permite la creación de elevadores sólo con poner bloques determinados. Distanc
 Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del mundito.
 
 ## Lands
-Protección de zonas. Puedes reclamar chunks para privatizarlos.
+Protección de zonas. Puedes reclamar chunks para privatizarlos. Límite 5 land por jugador y 50 cunks por land
 
 **Comandos:**
 
-`/claim` Reclamar un chunk
+`/land` Interfaz de opciones
 
-`/lands` Interfaz de opciones
+`/land map` Mapa de zonas
 
-`/lands delete` Eliminar área protegida
+`/land create <nombre>` Crea una zona protegida
+
+`/land delete` Eliminar zona en la que estás parado
+
+`/land rename` Cambiar nombre de la zona
+
+`/claim` Reclamar un chunk adicional para la zona actual
+
+`/unclaim` Desechar chunk reclamado en el que estás parado
+
+`/land setspawn` Establecer spawn de la zona
+
+`/land spawn <nombre>` Viajar al spawn de la zona
+
+`/land trust <nombre>` Agregar a un miembro
+
+`/land untrust <nombre>` Eliminar a un miembro
+
+`/land createcamp <nombre>` Crear una zona temporal. Expira en 1 día real
 
 ## Mobs To Eggs
 Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del Mundito. Capturas lanzando con clic derecho o golpeando directamente.
