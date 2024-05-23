@@ -10,6 +10,10 @@ No mueres inmediatamente. Caes al suelo y puedes ser revivido por un compañero 
 ## Graves
 Al morir dejas una tumba privada. Al reaparecer obtienes una brújula que te guía a su punto de muerte.
 
+**Comandos:**
+
+`/grave gui` Te muestra tus tumbas y te da la opción de teleportarte a ellas.
+
 ## Waystones
 Al colocar una magnetita puedes vincularla a una Warp Key que puedes usar para regresar a este lugar.
 
