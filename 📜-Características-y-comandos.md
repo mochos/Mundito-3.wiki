@@ -35,11 +35,11 @@ Mochila privada:
 
 **Comandos:**
 
-`/havenbags rename <nombre>` Cambiar el nombre a tu mochila
+`/bags rename <nombre>` Cambiar el nombre a tu mochila
 
-`/havenbags trust <nombre>` Permitir a otro jugador que abra tu mochila privada
+`/bags trust <nombre>` Permitir a otro jugador que abra tu mochila privada
 
-`/havenbags untrust <nombre>` Quitar permiso a otro jugador en tu mochila privada
+`/bags untrust <nombre>` Quitar permiso a otro jugador en tu mochila privada
 
 ## BottledExp
 Puedes convertir la experiencia en botellas de experiencia al golpear una mesa de encantamientos con un frasco de cristal.
