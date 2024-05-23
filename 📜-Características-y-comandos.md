@@ -21,8 +21,25 @@ Al colocar una magnetita puedes vincularla a una Warp Key que puedes usar para r
 
 ![](https://i.imgur.com/N2t9pn1.png)
 
-## Mochilas
-Tienes una mochila con espacios de inventario adicionales. Este inventario se conserva al morir.
+## HavenBags
+Puedes crear mochilas privadas o públicas. Puedes tener varias.
+
+**Recetas:**
+Mochila pública:
+
+![](https://i.imgur.com/ypyZlPD.png)
+
+Mochila privada:
+
+![](https://i.imgur.com/SqsOhKT.png)
+
+**Comandos:**
+
+`/havenbags rename <nombre>` Cambiar el nombre a tu mochila
+
+`/havenbags trust <nombre>` Permitir a otro jugador que abra tu mochila privada
+
+`/havenbags untrust <nombre>` Quitar permiso a otro jugador en tu mochila privada
 
 ## BottledExp
 Puedes convertir la experiencia en botellas de experiencia al golpear una mesa de encantamientos con un frasco de cristal.
