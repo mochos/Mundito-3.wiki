@@ -3,7 +3,11 @@
 <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fminecraft-server-status-badge.vercel.app%2Fapi%2Fserver%2Fmundito.mochos.xyz%3Fport%3D25565&style=for-the-badge" alt="Estado"/>
 </p>
 
-Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock. Servidor con lista blanca.
+Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
+
+## 🎮 ¿Cómo jugar?
+
+**Debes estar en la lista blanca** del servidor para poder ingresar. Si eres amigo de alguno de los miembros actuales y aún no estás en la lista blanca, [llena este formulario](https://mundito.mochos.xyz/inscripcion) para solicitar tu ingreso.
 
 **IP Java y Bedrock:** `mundito.mochos.xyz`
 
