@@ -21,25 +21,8 @@ Al colocar una magnetita puedes vincularla a una Warp Key que puedes usar para r
 
 ![](https://i.imgur.com/N2t9pn1.png)
 
-## HavenBags
-Puedes crear mochilas privadas o públicas. Puedes tener varias.
-
-**Recetas:**
-Mochila pública:
-
-![](https://i.imgur.com/ypyZlPD.png)
-
-Mochila privada:
-
-![](https://i.imgur.com/SqsOhKT.png)
-
-**Comandos:**
-
-`/bags rename <nombre>` Cambiar el nombre a tu mochila
-
-`/bags trust <nombre>` Permitir a otro jugador que abra tu mochila privada
-
-`/bags untrust <nombre>` Quitar permiso a otro jugador en tu mochila privada
+## eShulkerBox
+Te permite abrir tu caja de shulker sin necesidad de colocarla. Clic derecho en el aire para abrirla.
 
 ## BottledExp
 Puedes convertir la experiencia en botellas de experiencia al golpear una mesa de encantamientos con un frasco de cristal.
