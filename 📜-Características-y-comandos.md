@@ -27,14 +27,8 @@ Te permite abrir tu caja de shulker sin necesidad de colocarla. Clic derecho en 
 ## BottledExp
 Puedes convertir la experiencia en botellas de experiencia al golpear una mesa de encantamientos con un frasco de cristal.
 
-## LocketteX
-Puedes privatizar cofres para proteger su contenido. Para privatizar un cofre le debes poner un cartel con el texto [Protect]. 
-
-**Comandos (Ejecútalos mirando al cartel del cofre):**
-
-`/lockettex add <nombre>` Das acceso a un jugador a tu cofre protegido.
-
-`/lockettex remove <nombre>` Quitas acceso a un jugador a tu cofre protegido.
+## BlockLocker
+Coloca un cartel con clic derecho en un cofre para privatizarlo.
 
 ## One Player Sleep
 Un solo jugador durmiendo es necesario para amanecer.
