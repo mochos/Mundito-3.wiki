@@ -16,7 +16,7 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock. Servidor con 
 Si usas el launcher MultiMC, puedes descargar la instancia lista para importar en [este enlace](https://github.com/mochos/mundito.github.io/raw/main/_cliente/Mundito.zip "Descargar instancia MultiMC").
 
 **Archivos para extraer en carpeta .minecraft:**
-Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en  [este enlace](https://github.com/mochos/mundito.github.io/raw/main/_cliente/.minecraft.zip "Descargar mods y configuración").
+Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en  [este enlace](https://github.com/mochos/mundito.github.io/raw/main/_cliente/Mundito-OtrosLaunchers.zip "Descargar mods y configuración").
 
 ## ✅ Enlaces
 - [Discord de Team Mochos](https://discord.mochos.xyz/)
