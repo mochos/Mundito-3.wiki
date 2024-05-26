@@ -47,14 +47,7 @@ Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com
 ## Towny
 Creación de ciudades protegidas ante grifeo y robo.
 
-**Comandos de alcalde:**
-
-`/???` ???
-
-**Comandos de residente:**
-
-`/???` ???
-
+`Pendiente...`
 
 ## Mobs To Eggs
 Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del Mundito. Capturas lanzando con clic derecho o golpeando directamente.
