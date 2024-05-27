@@ -18,7 +18,7 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 
 |Instancia MultiMC                  |Archivos para otros launchers  |
 |-----------------------------------|-------------------------------|
-|Si usas el launcher MultiMC, puedes descargar la instancia lista para importar|Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en tu instalación de Fabric.|
+|Si usas el launcher MultiMC, puedes descargar la instancia lista para importar|Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en tu instalación de Fabric (0.15.11+).|
 |[Descargar](https://github.com/mochos/mundito.github.io/raw/main/_cliente/Fabric/Mundito.zip "Descargar instancia MultiMC")|[Descargar](https://github.com/mochos/mundito.github.io/raw/main/_cliente/Fabric/Mundito-OtrosLaunchers.zip "Descargar mods y configuración")|
 
 ## ✅ Enlaces
