@@ -45,9 +45,36 @@ Permite la creación de elevadores sólo con poner bloques determinados. Distanc
 Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del mundito.
 
 ## Towny
-Creación de ciudades protegidas ante grifeo y robo.
+Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permisos dentro de la ciudad. Adicionalmente los ciudadanos pueden privatizar chunks para si mismos con su propio sistema de permisos.
 
-`Pendiente...`
+**Comandos:**
+
+|Comando                            |Acción                         |Permisos                     |
+|-----------------------------------|-------------------------------|-----------------------------|
+|COMANDOS DE CIUDAD                 |                               |                             |
+|`'/t create <ciudad>'`             |Crear ciudad                   |Todos                        |
+|`'/t claim'`                       |Reclamar chunk para la ciudad  |Alcalde, Asistente           |
+|`'/t invite <nombre>'`             |Invitar a nuevo ciudadano           |Alcalde, Asistente      |
+|`'/accept /deny'` |Aceptar o rechazar invitación a ciudad          |Todos            |
+|`'/t leave'` |Abandonar ciudad           |Asistente, Ciudadano            |
+|`'/t toggle <flag>'`               |Alternar flags de la ciudad          |Alcalde, Asistente          |
+|`'/t claim outpost'`               |Crear un outpost           |Alcalde, Asistente           |
+|`'/t delete <nombre>'`             |Borrar ciudad          |Alcalde            |
+|`'/t rank add <nombre> assistant'` |Dar rango de asistente           |Alcalde            |
+|`'/t rank remove <nombre>'`        |Quitar rango de asistente           |Alcalde            |
+|`'/t set spawn'` |Establecer spawn de la ciudad           |Alcalde            |
+|`'/t spawn'` |Viajar a tu ciudad           |Alcalde, Asistente, Ciudadano            |
+|`'/t list'` |Ver lista de ciudades. Clic en nombre para viajar|Alcalde, Asistente, Ciudadano            |
+|COMANDOS DE LOTE|                               |                             |
+|`'/plot forsale'` |Poner chunk disponible para privatizar por ciudadano          |Alcalde, Asistente            |
+|`'/plot notforsale'` |Quitar disponibilidad del chunk          |Alcalde, Asistente           |
+|`'/plot claim'` |Reclamar chunk           |Alcalde, Asistente, Ciudadano            |
+|`'/plot unclaim'` |Abandonar chunk privado (Dejar público para ciudad)           |Alcalde, Asistente, Ciudadano            |
+|`'/plot perm add <nombre>'` |Dar permisos a otro jugador a un chunk privado|Alcalde, Asistente, Ciudadano            |
+|`'/plot perm remove <nombre>'` |Quitar permisos a otro jugador a un chunk privado|Alcalde, Asistente, Ciudadano            |
+|`'/plot perm gui'` |Interfaz de permisos del chunk          |Alcalde, Asistente, Ciudadano            |
+|`'/plot toggle <flag>'` |Alternar flags en el lote          |Alcalde, Asistente, Ciudadano            |
+
 
 ## Mobs To Eggs
 Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del Mundito. Capturas lanzando con clic derecho o golpeando directamente.
