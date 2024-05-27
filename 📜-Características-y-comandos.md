@@ -42,7 +42,7 @@ Permite la creación de elevadores sólo con poner bloques determinados. Distanc
 - Alfombra de lana blanca sobre bloque de lana blanca
 
 ## Shopkeepers
-Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del mundito.
+Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del Mundito (Pendiente).
 
 ## Towny
 Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permisos dentro de la ciudad. Adicionalmente los ciudadanos pueden privatizar chunks para si mismos con su propio sistema de permisos.
@@ -77,7 +77,7 @@ Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permis
 
 
 ## Mobs To Eggs
-Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del Mundito. Capturas lanzando con clic derecho o golpeando directamente.
+Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del Mundito (Pendiente). Capturas lanzando con clic derecho o golpeando directamente.
 
 **Criaturas permitidas:**
 
