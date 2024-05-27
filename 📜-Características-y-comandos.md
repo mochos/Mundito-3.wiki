@@ -51,7 +51,7 @@ Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permis
 
 |Comando                            |Acción                         |Permisos                     |
 |-----------------------------------|-------------------------------|-----------------------------|
-|COMANDOS DE CIUDAD                 |                               |                             |
+|**COMANDOS DE CIUDAD**                 |                               |                             |
 |`'/t create <ciudad>'`             |Crear ciudad                   |Todos                        |
 |`'/t claim'`                       |Reclamar chunk para la ciudad  |Alcalde, Asistente           |
 |`'/t invite <nombre>'`             |Invitar a nuevo ciudadano           |Alcalde, Asistente      |
@@ -65,7 +65,7 @@ Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permis
 |`'/t set spawn'` |Establecer spawn de la ciudad           |Alcalde            |
 |`'/t spawn'` |Viajar a tu ciudad           |Alcalde, Asistente, Ciudadano            |
 |`'/t list'` |Ver lista de ciudades. Clic en nombre para viajar|Alcalde, Asistente, Ciudadano            |
-|COMANDOS DE LOTE|                               |                             |
+|**COMANDOS DE LOTE**|                               |                             |
 |`'/plot forsale'` |Poner chunk disponible para privatizar por ciudadano          |Alcalde, Asistente            |
 |`'/plot notforsale'` |Quitar disponibilidad del chunk          |Alcalde, Asistente           |
 |`'/plot claim'` |Reclamar chunk           |Alcalde, Asistente, Ciudadano            |
