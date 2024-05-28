@@ -7,7 +7,7 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 
 ## 🎮 ¿Cómo jugar?
 
-**Debes estar en la lista blanca** del servidor para poder ingresar. Si eres amigo de alguno de los miembros actuales y aún no estás en la lista blanca, [llena este formulario](https://mundito.mochos.xyz/inscripcion) para solicitar tu ingreso.
+**Debes estar en la lista blanca** del servidor para poder ingresar. Si fuiste invitado al Mundito y aún no estás en la lista blanca, [llena este formulario](https://mundito.mochos.xyz/inscripcion) para solicitar tu ingreso.
 
 **IP Java y Bedrock:** `mundito.mochos.xyz`
 
