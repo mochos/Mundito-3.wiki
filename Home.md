@@ -5,6 +5,8 @@
 
 Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 
+## 📅 Fecha de inicio probable: Domingo 2 de junio
+
 ## 🎮 ¿Cómo jugar?
 
 **Debes estar en la lista blanca** del servidor para poder ingresar. Si fuiste invitado al Mundito y aún no estás en la lista blanca, [llena este formulario](https://mundito.mochos.xyz/inscripcion) para solicitar tu ingreso.
