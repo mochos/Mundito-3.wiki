@@ -1,4 +1,4 @@
-Si vas a participar en el Mundito, debes tener en cuenta las siguientes reglas para la buena convivencia de todos:
+Debes tener en cuenta las siguientes reglas para la buena convivencia de todos:
 
 1. No Griefing:
 > * No destruyas las construcciones de otros jugadores.
