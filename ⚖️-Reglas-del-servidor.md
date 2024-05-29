@@ -43,3 +43,10 @@ Si vas a participar en el Mundito, debes tener en cuenta las siguientes reglas p
 11. Protección de Información Personal:
 > * No compartas información personal tuya ni de otros jugadores.
 > * Mantén la seguridad y privacidad de todos los miembros del servidor.
+
+Al entrar en el Mundito declaras que aceptas que las sanciones serán aplicadas según criterio de la administración.  
+
+***
+
+El staff de Mundito creando esta página:
+![](https://i.imgur.com/EM7MD9y.jpg)
