@@ -1,3 +1,18 @@
+## EssentialsX
+Comandos de interacción esenciales.
+
+`/tpa <nombre>` Solicita teletransportarte a la ubicación de otro jugador.
+
+`/tpahere  <nombre>` Solicita a otro jugador teletransportarse a tu ubicación.
+
+`/tpaccept` Aceptar solicitud de teletransporte.
+
+`/tpdeny` Rechazar solicitud de teletransporte.
+
+`/m <nombre> <mensaje>` Envía un mensaje privado a otro jugador.
+
+`/r <mensaje>` Responde rápidamente al último jugador que te envió un mensaje..
+
 ## Lootin
 Los cofres de loot tienen inventario independiente para cada jugador. Basado en el mod Lootr
 
