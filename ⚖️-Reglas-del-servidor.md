@@ -33,7 +33,7 @@ Si vas a participar en el Mundito, debes tener en cuenta las siguientes reglas p
 > * Reporta cualquier bug al staff.
 
 9. Respeto al Entorno del Servidor:
-> * No generes lag innecesariamente (evita granjas de mobs excesivas, máquinas de redstone complejas, etc.).
+> * No generes lag innecesariamente (evita cualquier tipo de granja automática, máquinas de redstone que generen lag, etc.).
 > * Mantén el mundo limpio; evita dejar estructuras flotantes.
 
 10. Eventos y Competencias:
