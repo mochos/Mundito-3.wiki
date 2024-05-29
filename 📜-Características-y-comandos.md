@@ -5,9 +5,9 @@ Comandos de interacción esenciales.
 
 `/tpahere  <nombre>` Solicita a otro jugador teletransportarse a tu ubicación.
 
-`/tpaccept` Aceptar solicitud de teletransporte.
+`/tpaccept` Acepta solicitud de teletransporte.
 
-`/tpdeny` Rechazar solicitud de teletransporte.
+`/tpdeny` Rechaza solicitud de teletransporte.
 
 `/m <nombre> <mensaje>` Envía un mensaje privado a otro jugador.
 
