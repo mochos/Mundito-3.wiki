@@ -28,3 +28,4 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 ## ✅ Enlaces
 - [Discord de Team Mochos](https://discord.mochos.xyz/)
 - [Mapa dinámico](https://mundito.mochos.xyz/mapa)
+- [Estado del servicio](https://stats.uptimerobot.com/vpbB3Zq4A4)
