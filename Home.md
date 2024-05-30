@@ -11,10 +11,12 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 
 **Debes estar en la lista blanca** del servidor para poder ingresar. Si fuiste invitado al Mundito y aún no estás en la lista blanca, [llena este formulario](https://mochos.xyz/mundito/inscripcion) para solicitar tu ingreso.
 
+<!--
 **IP Java y Bedrock:** `mundito.mochos.xyz`
 
 **Puerto Bedrock:** `19132`
 > ℹ️ Para mayor facilidad en Bedrock puedes entrar a [mochos.xyz/mundito](https://mochos.xyz/mundito/) desde tu navegador web y enseguida dar clic en el botón **"Jugar en Bedrock"** para que el servidor se agregue automáticamente a tu juego.
+-->
 
 ## 📦 Mods recomendados (Java)
 
