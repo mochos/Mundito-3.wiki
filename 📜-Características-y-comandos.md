@@ -1,3 +1,13 @@
+## Seguridad
+
+Al ser un servidor no premium, cualquier persona puede entrar con tu nombre de usuario. Por eso hemos implementado un sistema de login para evitar impostores. Es importante para tu seguridad que no compartas tu contraseña.
+
+`/register <contraseña>` Establece tu contraseña en el primer inicio en Mundtio.
+
+`/login <contraseña>` Inicia sesión cada vez que entres a Mundito.
+
+`/changepass <antigua contraseña> <nueva contraseña>` Cambia tu contraseña.
+
 ## EssentialsX
 Comandos de interacción esenciales.
 
