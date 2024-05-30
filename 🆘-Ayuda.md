@@ -1,4 +1,4 @@
-##¿Cómo ocultar contraseña en stream?
+## ¿Cómo ocultar contraseña en stream?
 
 El modpack sugerido incluye un mod de macros al que le puedes asignar comandos. Para evitar que tu `/login` se vea en stream configura un macro para ejecutar el comando de la siguiente forma:
 
@@ -17,7 +17,7 @@ El modpack sugerido incluye un mod de macros al que le puedes asignar comandos. 
 4. Cuando entres Mundito solo presionas la tecla asignada al macro y este comando se ejecutará en silencio.
 
 
-##Problemas comunes
+## Problemas comunes
 
 |Problema                  |Solución  |
 |-----------------------------------|-------------------------------|
