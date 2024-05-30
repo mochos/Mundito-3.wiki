@@ -17,7 +17,7 @@ Comandos de interacción esenciales.
 Los cofres de loot tienen inventario independiente para cada jugador. Basado en el mod Lootr
 
 ## Treecapitator
-Los árboles caen completamente al talarlos.
+Los árboles caen completamente al talarlos con shift sostenido.
 
 ## Revive
 No mueres inmediatamente. Caes al suelo y puedes ser revivido por un compañero al darte clic derecho con una patata cocinada.
@@ -49,7 +49,7 @@ Coloca un cartel con clic derecho en un cofre para privatizarlo.
 Un solo jugador durmiendo es necesario para amanecer.
 
 ## Simple Elevators
-Permite la creación de elevadores sólo con poner bloques determinados. Distancia máxima entre elevadores: 64 bloques
+Permite la creación de elevadores sólo con poner bloques determinados.
 
 **Dos tipos de elevadores:**
 
