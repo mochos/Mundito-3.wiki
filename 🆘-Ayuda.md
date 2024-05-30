@@ -14,7 +14,7 @@ El modpack sugerido incluye un mod de macros al que le puedes asignar comandos. 
 
 ![](https://i.imgur.com/g0O1XGX.png)
 
-4. Cuando entres Mundito solo presionas la tecla asignada al macro y este comando se ejecutará en silencio.
+4. Cuando entres Mundito solo presionas la tecla asignada al macro y este comando se ejecutará en silencio. Si ya expusiste tu contraseña, usa el comando `/changepass <antigua contraseña> <nueva contraseña>` para cambiarla.
 
 
 ## Problemas comunes
