@@ -93,7 +93,8 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 |`'/t rank remove <nombre>'`        |Quitar rango de asistente           |Alcalde            |
 |`'/t set spawn'` |Establecer spawn de la ciudad           |Alcalde            |
 |`'/t spawn'` |Viajar a tu ciudad           |Alcalde, Asistente, Ciudadano            |
-|`'/t list'` |Ver lista de ciudades. Clic en nombre para viajar|Alcalde, Asistente, Ciudadano            |
+|`'/t list'` |Ver lista de ciudades. Clic en nombre para viajar|Todos           |
+|`'/t spawn <ciudad>'` |Viajar al spawn de otra ciudad          |Alcalde            |
 |**COMANDOS DE LOTE**|                               |                             |
 |`'/plot forsale'` |Poner chunk disponible para privatizar por ciudadano          |Alcalde, Asistente            |
 |`'/plot notforsale'` |Quitar disponibilidad del chunk          |Alcalde, Asistente           |
