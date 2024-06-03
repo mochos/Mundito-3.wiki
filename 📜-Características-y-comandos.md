@@ -46,9 +46,9 @@ Al colocar una magnetita puedes vincularla a una Warp Key que puedes usar para r
 
 ![](https://i.imgur.com/N2t9pn1.png)
 
-## ~~eShulkerBox~~
+## AxShulkers
 
-~~Te permite abrir tu caja de shulker sin necesidad de colocarla. Clic derecho en el aire para abrirla.~~
+Te permite abrir tu caja de shulker sin necesidad de colocarla. Clic derecho en el aire para abrirla.
 
 ## BottledExp
 Puedes convertir la experiencia en botellas de experiencia al golpear una mesa de encantamientos con un frasco de cristal.
