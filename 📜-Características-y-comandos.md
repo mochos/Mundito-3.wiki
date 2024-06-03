@@ -82,29 +82,29 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 |Comando                            |Acción                         |Permisos                     |
 |-----------------------------------|-------------------------------|-----------------------------|
 |**COMANDOS DE CIUDAD**                 |                               |                             |
-|`'/t create <ciudad>'`             |Crear ciudad                   |Todos                        |
-|`'/t claim'`                       |Reclamar chunk para la ciudad  |Alcalde, Asistente           |
-|`'/t invite <nombre>'`             |Invitar a nuevo ciudadano           |Alcalde, Asistente      |
-|`'/accept /deny'` |Aceptar o rechazar invitación a ciudad          |Todos            |
-|`'/t leave'` |Abandonar ciudad           |Asistente, Ciudadano            |
-|`'/t toggle <flag>'`               |Alternar flags de la ciudad          |Alcalde, Asistente          |
-|`'/t claim outpost'`               |Crear un outpost           |Alcalde, Asistente           |
-|`'/t delete <nombre>'`             |Borrar ciudad          |Alcalde            |
-|`'/t rank add <nombre> assistant'` |Dar rango de asistente           |Alcalde            |
-|`'/t rank remove <nombre>'`        |Quitar rango de asistente           |Alcalde            |
-|`'/t set spawn'` |Establecer spawn de la ciudad           |Alcalde            |
-|`'/t spawn'` |Viajar a tu ciudad           |Alcalde, Asistente, Ciudadano            |
-|`'/t list'` |Ver lista de ciudades. Clic en nombre para viajar|Todos           |
-|`'/t spawn <ciudad>'` |Viajar al spawn de otra ciudad          |Alcalde            |
+|`/t create <ciudad>`             |Crear ciudad                   |Todos                        |
+|`/t claim`                       |Reclamar chunk para la ciudad  |Alcalde, Asistente           |
+|`/t invite <nombre>`             |Invitar a nuevo ciudadano           |Alcalde, Asistente      |
+|`/accept /deny` |Aceptar o rechazar invitación a ciudad          |Todos            |
+|`/t leave` |Abandonar ciudad           |Asistente, Ciudadano            |
+|`/t toggle <flag>`               |Alternar flags de la ciudad          |Alcalde, Asistente          |
+|`/t claim outpost`               |Crear un outpost           |Alcalde, Asistente           |
+|`/t delete <nombre>`             |Borrar ciudad          |Alcalde            |
+|`/t rank add <nombre> assistant` |Dar rango de asistente           |Alcalde            |
+|`/t rank remove <nombre>`        |Quitar rango de asistente           |Alcalde            |
+|`/t set spawn` |Establecer spawn de la ciudad           |Alcalde            |
+|`/t spawn` |Viajar a tu ciudad           |Alcalde, Asistente, Ciudadano            |
+|`/t list` |Ver lista de ciudades. Clic en nombre para viajar|Todos           |
+|`/t spawn <ciudad>` |Viajar al spawn de otra ciudad          |Alcalde            |
 |**COMANDOS DE LOTE**|                               |                             |
-|`'/plot forsale'` |Poner chunk disponible para privatizar por ciudadano          |Alcalde, Asistente            |
-|`'/plot notforsale'` |Quitar disponibilidad del chunk          |Alcalde, Asistente           |
-|`'/plot claim'` |Reclamar chunk           |Alcalde, Asistente, Ciudadano            |
-|`'/plot unclaim'` |Abandonar chunk privado (Dejar público para ciudad)           |Alcalde, Asistente, Ciudadano            |
-|`'/plot perm add <nombre>'` |Dar permisos a otro jugador a un chunk privado|Alcalde, Asistente, Ciudadano            |
-|`'/plot perm remove <nombre>'` |Quitar permisos a otro jugador a un chunk privado|Alcalde, Asistente, Ciudadano            |
-|`'/plot perm gui'` |Interfaz de permisos del chunk          |Alcalde, Asistente, Ciudadano            |
-|`'/plot toggle <flag>'` |Alternar flags en el lote          |Alcalde, Asistente, Ciudadano            |
+|`/plot forsale` |Poner chunk disponible para privatizar por ciudadano          |Alcalde, Asistente            |
+|`/plot notforsale` |Quitar disponibilidad del chunk          |Alcalde, Asistente           |
+|`/plot claim` |Reclamar chunk           |Alcalde, Asistente, Ciudadano            |
+|`/plot unclaim` |Abandonar chunk privado (Dejar público para ciudad)           |Alcalde, Asistente, Ciudadano            |
+|`/plot perm add <nombre>` |Dar permisos a otro jugador a un chunk privado. ⚠️ Después de esto debes usar `/plot perm gui` para establecer cuales permisos tiene cada persona agregada.|Alcalde, Asistente, Ciudadano            |
+|`/plot perm remove <nombre>` |Quitar permisos a otro jugador a un chunk privado|Alcalde, Asistente, Ciudadano            |
+|`/plot perm gui` |Interfaz de permisos del chunk          |Alcalde, Asistente, Ciudadano            |
+|`/plot toggle <flag>` |Alternar flags en el lote          |Alcalde, Asistente, Ciudadano            |
 
 
 ## Mobs To Eggs
