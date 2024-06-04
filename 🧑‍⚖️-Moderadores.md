@@ -6,11 +6,11 @@ Los moderadores son los encargados de mantener la paz y la integridad en Mundito
 
 `/whitelist on` Encender la lista blanca.
 
-`/awhitelist add <nombre>` Agregar jugador a la lista blanca.
-
-`/ban <nombre> [Razón]` Vetar jugador por nombre de usuario. Podrá ingresar con otro nombre.
+`/whitelist add <nombre>` Agregar jugador a la lista blanca.
 
 `/kick <nombre> [Razón]` Expulsar jugador por nombre de usuario. Podrá volver ingresar.
+
+`/ban <nombre> [Razón]` Vetar jugador por nombre de usuario. Podrá ingresar con otro nombre.
 
 `/banip <nombre> [Razón]` Vetar ip del jugador. No podrá entrar con otros nombres de usuario en esa misma conexión.
 
