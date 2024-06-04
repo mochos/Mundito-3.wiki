@@ -12,7 +12,7 @@ Al ser un servidor no premium, cualquier persona puede entrar con tu nombre de u
 
 Mapa dinámico que se actualiza automáticamente con las construcciones y los territorios de las ciudades.
 
-https://mochos.xyz/mundito/mapa/
+[mochos.xyz/mundito/mapa](https://mochos.xyz/mundito/mapa/)
 
 ## EssentialsX
 Comandos de interacción esenciales.
