@@ -10,6 +10,8 @@ Los moderadores son los encargados de mantener la paz y la integridad en Mundito
 
 `/ban <nombre> [Razón]` Vetar jugador por nombre de usuario. Podrá ingresar con otro nombre.
 
+`/kick <nombre> [Razón]` Expulsar jugador por nombre de usuario. Podrá volver ingresar.
+
 `/banip <nombre> [Razón]` Vetar ip del jugador. No podrá entrar con otros nombres de usuario en esa misma conexión.
 
 `/tempban <nombre> <tiempo> [Razón]` Vetar temporalmente a un jugador. (Ejemplos de tiempos: 5h = 5 horas - 2w = 2 semanas - 4m = 4 meses)
