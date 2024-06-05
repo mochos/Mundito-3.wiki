@@ -95,6 +95,7 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 |`/t leave` |Abandonar ciudad           |Asistente, Ciudadano            |
 |`/t toggle <flag>`               |Alternar flags de la ciudad          |Alcalde, Asistente          |
 |`/t claim outpost`               |Crear un outpost           |Alcalde, Asistente           |
+|`/t outpost <número>`               |Viajar a un outpost de la ciudad           |Alcalde, Asistente, Ciudadano|
 |`/t delete <nombre>`             |Borrar ciudad          |Alcalde            |
 |`/t rank add <nombre> assistant` |Dar rango de asistente           |Alcalde            |
 |`/t rank remove <nombre>`        |Quitar rango de asistente           |Alcalde            |
