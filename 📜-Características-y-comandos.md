@@ -114,6 +114,7 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 |`/plot perm remove <nombre>` |Quitar permisos a otro jugador a un chunk privado|Alcalde, Asistente, Ciudadano            |
 |`/plot perm gui` |Interfaz de permisos del chunk          |Alcalde, Asistente, Ciudadano            |
 |`/plot toggle <flag>` |Alternar flags en el lote          |Alcalde, Asistente, Ciudadano            |
+|`/plot set embassy` |Establecer lote como embajada          |Alcalde, Asistente            |
 
 
 ## Mobs To Eggs
