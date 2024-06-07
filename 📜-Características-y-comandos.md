@@ -43,7 +43,7 @@ Los árboles caen completamente al talarlos con shift sostenido.
 No mueres inmediatamente. Caes al suelo y puedes ser revivido por un compañero al darte clic derecho con una patata cocinada.
 
 ## Graves
-Al morir dejas una tumba privada con todo tu inventario y el 30% de tu experiencia. Se volverá pública después de 3 horas. Al reaparecer obtienes una brújula que te guía a su punto de muerte.
+Al morir dejas una tumba privada con todo tu inventario y el 30% de tu experiencia. Se volverá pública después de 3 horas. Al reaparecer obtienes una brújula que te guía a su punto de muerte. Si el jugador muere a manos de otro jugador, hay un 20% de probabilidad de que suelte su cabeza.
 
 **Comandos:**
 
