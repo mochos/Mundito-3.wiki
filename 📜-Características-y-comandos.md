@@ -83,7 +83,7 @@ Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com
 ## Towny
 Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permisos dentro de la ciudad. Adicionalmente los ciudadanos pueden privatizar chunks para si mismos con su propio sistema de permisos.
 
-Territorio: Cada ciudad recién fundada puede reclamar 9 chunks. Por cada ciudadano adicional puede reclamar 9 chunks más hasta un límite de 72. Todos los chunks reclamados tienen que estar juntos.
+Territorio: Cada ciudad recién fundada puede reclamar 9 chunks. Por cada ciudadano adicional puede reclamar 9 chunks más ~~hasta un límite de 72.~~ Todos los chunks reclamados tienen que estar juntos.
 
 Outposts: Los outposts son territorios de la ciudad alejados del territorio principal. Cada ciudad recién fundada puede crear 2 outposts.  Por cada ciudadano adicional puede crear 2 outposts más hasta un límite de 16.
 
