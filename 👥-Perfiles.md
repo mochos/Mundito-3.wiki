@@ -1,3 +1,14 @@
+## 🎥 Streamers
+
+Los streamers pueden anunciar en el chat cuando estén en directo por medio de un comando sencillo.
+
+`/stream <usuario de twitch>` Registras el nombre de usuario de tu canal de Twitch.
+
+`/stream` Haces el anuncio en todo el servidor de que estás en directo.
+
+
+## 🧑‍⚖️ Moderadores
+
 Los moderadores son los encargados de mantener la paz y la integridad en Mundito para lo que se les otorgan las siguientes habilidades.
 
 **Comandos:**
