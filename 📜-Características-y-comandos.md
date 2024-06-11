@@ -31,7 +31,11 @@ Comandos de interacción esenciales.
 
 `/m <nombre> <mensaje>` Envía un mensaje privado a otro jugador.
 
-`/r <mensaje>` Responde rápidamente al último jugador que te envió un mensaje..
+`/r <mensaje>` Responde rápidamente al último jugador que te envió un mensaje.
+
+`/balance` Consulta el dinero en tu cuenta bancaria.
+
+`/pay <nombre> <cantidad>` Envía dinero a otro jugador.
 
 ## Lootin
 Los cofres de loot tienen inventario independiente para cada jugador. Basado en el mod Lootr
