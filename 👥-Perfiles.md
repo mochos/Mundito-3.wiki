@@ -1,6 +1,6 @@
 ## 🎥 Streamers
 
-Los streamers pueden anunciar en el chat cuando estén en directo por medio de un comando sencillo.
+Los streamers pueden anunciar en el chat cuando estén en directo por medio de un comando sencillo. Primero debes solicitar a la administración que te habiliten este permiso.
 
 `/stream <usuario de twitch>` Registras el nombre de usuario de tu canal de Twitch.
 
