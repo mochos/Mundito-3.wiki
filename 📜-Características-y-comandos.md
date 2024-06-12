@@ -124,7 +124,7 @@ Reclamar chunk para la ciudad: $200 (Incrementa un 1.5% por cata chunk que posee
 |`/t list` |Ver lista de ciudades. Clic en nombre para viajar|Todos           |
 |`/t spawn <ciudad>` |Viajar al spawn de otra ciudad          |Alcalde            |
 |**COMANDOS DE LOTE**|                               |                             |
-|`/plot forsale` |Poner chunk disponible para privatizar por ciudadano          |Alcalde, Asistente            |
+|`/plot forsale [precio]` |Poner chunk disponible para privatizar por ciudadano. Precio opcional. |Alcalde, Asistente            |
 |`/plot notforsale` |Quitar disponibilidad del chunk          |Alcalde, Asistente           |
 |`/plot claim` |Reclamar chunk           |Alcalde, Asistente, Ciudadano            |
 |`/plot unclaim` |Abandonar chunk privado (Dejar público para ciudad)           |Alcalde, Asistente, Ciudadano            |
