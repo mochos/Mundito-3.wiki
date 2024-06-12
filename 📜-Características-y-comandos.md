@@ -91,6 +91,10 @@ Territorio: Cada ciudad recién fundada puede reclamar 9 chunks. Por cada ciudad
 
 Outposts: Los outposts son territorios de la ciudad alejados del territorio principal. Cada ciudad recién fundada puede crear 2 outposts.  Por cada ciudadano adicional puede crear 2 outposts más hasta un límite de 16.
 
+**Precios:**
+
+Crear una nueva ciudad: $500
+
 **Comandos:**
 
 |Comando                            |Acción                         |Permisos                     |
@@ -100,6 +104,7 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 |`/t claim`                       |Reclamar chunk para la ciudad  |Alcalde, Asistente           |
 |`/t invite <nombre>`             |Invitar a nuevo ciudadano           |Alcalde, Asistente      |
 |`/accept /deny` |Aceptar o rechazar invitación a ciudad          |Todos            |
+|`/t set spawncost <cantidad>` |Establece el precio para viajar a tu ciudad         |Alcalde     |
 |`/t leave` |Abandonar ciudad           |Asistente, Ciudadano            |
 |`/t toggle <flag>`               |Alternar flags de la ciudad          |Alcalde, Asistente          |
 |`/t claim outpost`               |Crear un outpost           |Alcalde, Asistente           |
