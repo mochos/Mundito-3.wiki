@@ -93,7 +93,11 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 
 **Precios:**
 
-Crear una nueva ciudad: $500
+Crear una nueva ciudad: $1000
+
+Crear un outpost: $800
+
+Reclamar chunk para la ciudad: $200 (Incrementa un 30%...)
 
 **Comandos:**
 
