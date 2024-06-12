@@ -97,7 +97,7 @@ Crear una nueva ciudad: $1000
 
 Crear un outpost: $800
 
-Reclamar chunk para la ciudad: $200 (Incrementa un 30%...)
+Reclamar chunk para la ciudad: $200 (Incrementa un 1.5% por cata chunk que posee la ciudad)
 
 **Comandos:**
 
@@ -109,6 +109,7 @@ Reclamar chunk para la ciudad: $200 (Incrementa un 30%...)
 |`/t invite <nombre>`             |Invitar a nuevo ciudadano           |Alcalde, Asistente      |
 |`/accept /deny` |Aceptar o rechazar invitación a ciudad          |Todos            |
 |`/t set spawncost <cantidad>` |Establece el precio para viajar a tu ciudad         |Alcalde     |
+|`/t deposit <cantidad>` |Deposita dinero a la ciudad         |Alcalde, Asistente, Ciudadano     |
 |`/t leave` |Abandonar ciudad           |Asistente, Ciudadano            |
 |`/t toggle <flag>`               |Alternar flags de la ciudad          |Alcalde, Asistente          |
 |`/t claim outpost`               |Crear un outpost           |Alcalde, Asistente           |
