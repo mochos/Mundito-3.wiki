@@ -22,6 +22,6 @@ Puedes entrar con tu Minecraft Vanilla pero si eres usuario de Java te dejamos e
 
 |Instancia MultiMC                  |Archivos para otros launchers  |
 |-----------------------------------|-------------------------------|
-|Si usas el launcher MultiMC, puedes descargar la instancia lista para importar|Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en tu instalación de [Fabric](https://fabricmc.net/use/installer/) (0.15.11+).<br><br>⚠️⚠️**IMPORTANTE** tener instalado Fabric. No funciona en Forge ni Vanilla⚠️⚠️|
+|Si usas el launcher MultiMC, puedes descargar la instancia lista para importar<br><br>Si algo no funciona bien, consulta la [sección de ayuda](https://github.com/mochos/mundito.github.io/wiki/%F0%9F%86%98-Ayuda#problemas-comunes).|Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en tu instalación de [Fabric](https://fabricmc.net/use/installer/) (0.15.11+).<br><br>⚠️⚠️⚠️⚠️⚠️⚠️<br>**IMPORTANTE** tener instalado Fabric. No funciona en Forge ni Vanilla<br>⚠️⚠️⚠️⚠️⚠️⚠️<br><br>Si algo no funciona bien, consulta la [sección de ayuda](https://github.com/mochos/mundito.github.io/wiki/%F0%9F%86%98-Ayuda#problemas-comunes).|
 |[Descargar](https://github.com/mochos/mundito.github.io/raw/main/cliente/Fabric/Mundito.zip "Descargar instancia MultiMC")|[Descargar](https://github.com/mochos/mundito.github.io/raw/main/cliente/Fabric/Mundito-OtrosLaunchers.zip "Descargar mods y configuración")|
 
