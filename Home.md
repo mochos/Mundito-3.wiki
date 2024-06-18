@@ -7,7 +7,7 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 
 ## 🎮 ¿Cómo jugar?
 
-**Debes estar en la lista blanca** del servidor para poder ingresar. Si fuiste invitado al Mundito y aún no estás en la lista blanca, [llena este formulario](https://mochos.xyz/mundito/inscripcion) para solicitar tu ingreso.
+Para entrar en mundito debes haber sido invitado por uno de los pioneros. Solicita a la persona que te invitó que te de acceso.
 
 <!--
 **IP Java y Bedrock:** `mundito.mochos.xyz`
@@ -18,8 +18,10 @@ Survival vanilla con plugins compatible con Java 1.20.1 y Bedrock.
 
 ## 📦 Mods recomendados (Java)
 
+Puedes entrar con tu Minecraft Vanilla pero si eres usuario de Java te dejamos estos mods recomendados que agregan mejoras a tu experiencia como shaders, paquetes de recursos, animaciones, mapa, etc.
+
 |Instancia MultiMC                  |Archivos para otros launchers  |
 |-----------------------------------|-------------------------------|
-|Si usas el launcher MultiMC, puedes descargar la instancia lista para importar|Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en tu instalación de [Fabric](https://fabricmc.net/use/installer/) (0.15.11+).|
+|Si usas el launcher MultiMC, puedes descargar la instancia lista para importar|Si usas cualquier otro launcher, descarga los archivos para extraer en la carpeta *".minecraft"* en tu instalación de [Fabric](https://fabricmc.net/use/installer/) (0.15.11+).<br><br>⚠️⚠️**IMPORTANTE** tener instalado Fabric. No funciona en Forge ni Vanilla⚠️⚠️|
 |[Descargar](https://github.com/mochos/mundito.github.io/raw/main/cliente/Fabric/Mundito.zip "Descargar instancia MultiMC")|[Descargar](https://github.com/mochos/mundito.github.io/raw/main/cliente/Fabric/Mundito-OtrosLaunchers.zip "Descargar mods y configuración")|
 
