@@ -82,7 +82,9 @@ Permite la creación de elevadores sólo con poner bloques determinados.
 - Alfombra de lana blanca sobre bloque de lana blanca
 
 ## Shopkeepers
-Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del Mundito (Pendiente).
+Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del spawn.
+
+⚠️⚠️⚠️ **NO PONGAN SHOPKEEPERS DE CRIATURAS AGRESIVAS DENTRO DE LOS PUEBLOS PORQUE SE DESAPARECEN**
 
 ## Towny
 Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permisos dentro de la ciudad. Adicionalmente los ciudadanos pueden privatizar chunks para si mismos con su propio sistema de permisos.
@@ -136,7 +138,7 @@ Reclamar chunk para la ciudad: $200 (Incrementa un 1.5% por cata chunk que posee
 
 
 ## Mobs To Eggs
-Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del Mundito (Pendiente). Capturas lanzando con clic derecho o golpeando directamente.
+Puedes capturar criaturas con un capturador de criaturas que consigues en la tienda del spawn. Capturas lanzando con clic derecho o golpeando directamente.
 
 **Criaturas permitidas:**
 
