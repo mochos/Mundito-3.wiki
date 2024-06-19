@@ -95,11 +95,7 @@ Outposts: Los outposts son territorios de la ciudad alejados del territorio prin
 
 **Precios:**
 
-Crear una nueva ciudad: $100
-
-Crear un outpost: $300
-
-Comprar chunk para la ciudad: $100 (Incrementa un 1.5% por cada chunk que posee la ciudad)
+Los precios se muestran en los indicadores económicos del banco.
 
 **Comandos:**
 
