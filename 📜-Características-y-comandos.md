@@ -40,8 +40,8 @@ Comandos de interacción esenciales.
 ## Lootin
 Los cofres de loot tienen inventario independiente para cada jugador. Basado en el mod Lootr
 
-## Treecapitator
-Los árboles caen completamente al talarlos con shift sostenido.
+## UltimateTimber
+Los árboles caen completamente al talarlos.
 
 ## Revive
 No mueres inmediatamente. Caes al suelo y puedes ser revivido por un compañero al darte clic derecho con una patata cocinada.
