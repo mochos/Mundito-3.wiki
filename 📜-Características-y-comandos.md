@@ -35,6 +35,8 @@ Comandos de interacción esenciales.
 
 `/balance` Consulta el dinero en tu cuenta bancaria.
 
+`/trash` Tira tus objetos a la basura.
+
 `/pay <nombre> <cantidad>` Envía dinero a otro jugador.
 
 ## Lootin
