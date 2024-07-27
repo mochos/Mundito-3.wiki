@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/mochos/mundito.github.io/main/marca/Mundito-logo-300.png" alt="Logo" width="300" /><br><br>
-<a href="https://stats.uptimerobot.com/vpbB3Zq4A4" target="_blank"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fminecraft-server-status-badge.vercel.app%2Fapi%2Fserver%2Fmundito.mochos.xyz%3Fport%3D25565&style=for-the-badge" alt="Estado"/></a> <a href="https://stats.uptimerobot.com/vpbB3Zq4A4" target="_blank"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fmapa.mochos.xyz%2F&up_message=Online&down_message=Offline&style=for-the-badge&label=Dynmap"></a>
+<a href="https://stats.uptimerobot.com/vpbB3Zq4A4" target="_blank"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fminecraft-server-status-badge.vercel.app%2Fapi%2Fserver%2Fmundito.mochos.xyz%3Fport%3D25565&style=for-the-badge" alt="Estado"/></a> <a href="https://stats.uptimerobot.com/vpbB3Zq4A4" target="_blank"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fmapa.mochos.xyz%2F&up_message=Online&down_message=Offline&style=for-the-badge&label=Dynmap&up_color=97ca00"></a>
 
 </p>
 
