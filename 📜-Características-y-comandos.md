@@ -117,7 +117,7 @@ Los precios se muestran en los indicadores económicos del banco.
 |`/t set outpost`               |Establecer spawn del outpost          |Alcalde, Asistente|
 |`/t outpost <número>`               |Viajar a un outpost de la ciudad           |Alcalde, Asistente, Ciudadano|
 |`/t delete <nombre>`             |Borrar ciudad          |Alcalde            |
-|`/t rank add <nombre> assistant` |Dar rango de asistente           |Alcalde            |
+|`/t rank add <nombre> asistente` |Dar rango de asistente           |Alcalde            |
 |`/t rank remove <nombre>`        |Quitar rango de asistente           |Alcalde            |
 |`/t set spawn` |Establecer spawn de la ciudad           |Alcalde            |
 |`/t spawn` |Viajar a tu ciudad           |Alcalde, Asistente, Ciudadano            |
