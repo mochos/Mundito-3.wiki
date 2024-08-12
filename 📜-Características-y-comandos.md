@@ -2,6 +2,12 @@
 
 `/ayuda` Muestra enlaces de interés de Mundito
 
+## TelegramChat
+
+Chatear en el mundito desde el bot de Telegram. Conectate al chat en [este enlace](https://t.me/munditochat_bot "Conectar al bot de Telegram")
+
+`/linktelegram` Vincular tu usuario de Mundito para poder chatear desde Telegram.
+
 ## Seguridad
 
 Al ser un servidor no premium, cualquier persona puede entrar con tu nombre de usuario. Por eso hemos implementado un sistema de login para evitar impostores. Es importante para tu seguridad que no compartas tu contraseña.
