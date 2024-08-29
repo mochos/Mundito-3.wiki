@@ -92,7 +92,7 @@ Permite la creación de elevadores sólo con poner bloques determinados.
 ## Shopkeepers
 Tiendas para comerciar items entre jugadores. [Tutorial](https://www.youtube.com/watch?v=0Ux-cMpE_Co). Los huevos se consiguen en la tienda del spawn.
 
-⚠️ **NO PONGAS SHOPKEEPERS DE CRIATURAS AGRESIVAS DENTRO DE LAS CIUDADES PORQUE SE DESAPARECEN** ⚠️
+⚠️ **NO PONGAS SHOPKEEPERS DE CRIATURAS HOSTILES DENTRO DE LAS CIUDADES PORQUE SE DESAPARECEN** ⚠️
 
 ## Towny
 Creación de ciudades protegidas ante grifeo y robo. Cada ciudadano tiene permisos dentro de la ciudad. Adicionalmente los ciudadanos pueden privatizar chunks para si mismos con su propio sistema de permisos.
