@@ -6,7 +6,17 @@
 
 Chatear en el mundito desde el bot de Telegram. Conectate al chat en [este enlace](https://t.me/munditochat_bot "Conectar al bot de Telegram")
 
-`/linktelegram` Vincular tu usuario de Mundito para poder chatear desde Telegram.
+`/linktelegram` Vincula tu usuario de Mundito para poder chatear desde Telegram.
+
+## Simple Voice Chat
+
+Chat de voz de proximidad. En la ventana de configuración del mod se pueden crear grupos de conversación para estar siempre conectados a la voz sin importar la distancia.
+
+`/voicechat join <nombre del grupo>` Te conecta al grupo con ese nombre.
+
+`/voicechat join <id del grupo>` Te conecta al grupo con ese ID.
+
+`/voicechat leave` Te desconecta de tu grupo actual.
 
 ## Seguridad
 
